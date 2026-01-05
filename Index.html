@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Well-being Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h1>SafeSpace</h1>
+    <p class="tagline">
+      You are not broken.<br>
+      You are human.
+    </p>
+
+    <div class="menu">
+      <button class="menu-btn active" data-target="ai">🤖 Chat with AI</button>
+      <button class="menu-btn" data-target="thoughts">📝 Share Thoughts</button>
+      <button class="menu-btn" data-target="specialist">👨‍⚕️ Contact Specialist</button>
+      <button class="menu-btn" data-target="learn">📘 Learn Well-being</button>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main">
+
+    <!-- CHAT WITH AI -->
+    <section class="content active" id="ai">
+      <h2>Chat with AI</h2>
+      <p class="subtitle">A calm, judgment-free space.</p>
+
+      <div class="chat-box" id="chatBox">
+        <div class="message ai">
+          Hi. I’m here. What’s on your mind?
+        </div>
+      </div>
+
+      <div class="chat-input">
+        <input type="text" id="userInput" placeholder="Type your thoughts..." />
+        <button onclick="sendMessage()">Send</button>
+      </div>
+    </section>
+
+    <!-- SHARE THOUGHTS -->
+    <section class="content" id="thoughts">
+      <h2>Share Your Thoughts</h2>
+      <p>Write without fear. No judgment. No fixing.</p>
+      <textarea placeholder="Write here..."></textarea>
+    </section>
+
+    <!-- CONTACT SPECIALIST -->
+    <section class="content" id="specialist">
+      <h2>Contact Specialist</h2>
+      <p>Talk to trained professionals when you need real human help.</p>
+    </section>
+
+    <!-- LEARN -->
+    <section class="content" id="learn">
+      <h2>Learn About Well-being</h2>
+      <p>Understand stress, emotions, and mental clarity.</p>
+    </section>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
